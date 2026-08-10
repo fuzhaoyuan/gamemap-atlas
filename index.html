@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Gamemap Atlas</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar">
+      <header class="sidebar-header">
+        <h1>Gamemap Atlas</h1>
+        <p class="tagline">Where game locations really are</p>
+      </header>
+
+      <div class="sidebar-body">
+        <section class="section">
+          <div class="section-head">
+            <h2>Game</h2>
+            <button id="add-game" class="ghost-btn editor-only" title="Add a game">+</button>
+          </div>
+          <select id="game-select"></select>
+          <div id="game-meta" class="muted"></div>
+        </section>
+
+        <section class="section editor-only" id="candidates-section" hidden>
+          <h2>Checklist</h2>
+          <p class="muted">Locations the wiki lists for this game. <b>search</b> hands one to the box below; add it from there.</p>
+          <div class="tabs" id="candidate-tabs">
+            <button class="tab is-active" data-kind="region">Regions <span id="candidate-count" class="count"></span></button>
+            <button class="tab" data-kind="site">Sites <span id="site-count" class="count"></span></button>
+          </div>
+          <p class="muted tab-note" id="site-note" hidden>Buildings inside cities. Saved as a point, not an outline.</p>
+          <div id="candidate-list"></div>
+        </section>
+
+        <section class="section">
+          <h2>Search</h2>
+          <input type="text" id="search-input" placeholder="Search a place…" autocomplete="off" />
+          <label class="check search-scope">
+            <input type="checkbox" id="search-in-view" /> Only search current view
+          </label>
+          <div id="search-results"></div>
+          <div id="mark-row" class="mark-row" hidden>
+            <button id="mark-btn" class="primary-btn">Mark as landmark</button>
+          </div>
+        </section>
+
+        <section class="section">
+          <div class="section-head">
+            <h2>Landmarks</h2>
+            <span id="landmark-count" class="count"></span>
+          </div>
+          <ul id="landmark-list" class="landmark-list"></ul>
+        </section>
+
+        <section class="section editor-only">
+          <h2>Edit</h2>
+          <label class="check">
+            <input type="checkbox" id="show-boundary" checked /> Show region boundary
+          </label>
+          <label class="check">
+            <input type="checkbox" id="edit-boundary" /> Edit boundary edges
+          </label>
+
+          <div class="field">
+            <label for="game-name">Name</label>
+            <input type="text" id="game-name" />
+          </div>
+
+          <div class="field">
+            <label>Theme</label>
+            <div class="swatches">
+              <label class="swatch">
+                <input type="color" id="theme-primary" />
+                <span>Primary</span>
+              </label>
+              <label class="swatch">
+                <input type="color" id="theme-secondary" />
+                <span>Secondary</span>
+              </label>
+            </div>
+            <div id="theme-presets" class="presets"></div>
+          </div>
+
+          <button id="save-game" class="primary-btn">Save game file</button>
+          <button id="delete-game" class="danger-btn">Delete game</button>
+        </section>
+
+        <p id="viewer-note" class="muted footnote" hidden>
+          Read-only view. Run <code>node server.js</code> locally to edit.
+        </p>
+      </div>
+    </aside>
+
+    <button id="sidebar-toggle" aria-label="Toggle sidebar">‹</button>
+    <div id="map"></div>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

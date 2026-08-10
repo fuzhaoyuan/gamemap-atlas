@@ -1,0 +1,723 @@
+{
+  "gameId": "assassin-s-creed-black-flag-resynced",
+  "generated": "2026-08-10",
+  "source": "assassinscreed.fandom.com (CC BY-SA)",
+  "candidates": [
+    {
+      "name": "Abaco Island",
+      "aka": [],
+      "kind": "region",
+      "realName": "Abaco Islands",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Abaco_Island"
+    },
+    {
+      "name": "Ambergris Key",
+      "aka": [],
+      "kind": "region",
+      "realName": "Ambergris Caye",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Ambergris_Key"
+    },
+    {
+      "name": "Andreas Island",
+      "aka": [],
+      "kind": "region",
+      "realName": "San Andrés (island)",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Andreas_Island"
+    },
+    {
+      "name": "Anotto Bay",
+      "aka": [],
+      "kind": "region",
+      "realName": "Annotto Bay",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Anotto_Bay"
+    },
+    {
+      "name": "Antocha wreck",
+      "aka": [],
+      "kind": "region",
+      "realName": "Nuestra Señora de Atocha",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Antocha_wreck"
+    },
+    {
+      "name": "Arroyos",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Arroyos"
+    },
+    {
+      "name": "Basilica Menor de San Francisco de Asis",
+      "aka": [],
+      "kind": "site",
+      "realName": "Basilica Menor de San Francisco de Asis",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Basilica_Menor_de_San_Francisco_de_Asis"
+    },
+    {
+      "name": "Black Island",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Black_Island"
+    },
+    {
+      "name": "Cabo de Cruz",
+      "aka": [],
+      "kind": "region",
+      "realName": "Cape Cruz",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Cabo_de_Cruz"
+    },
+    {
+      "name": "Cape Bonavista",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Cape_Bonavista"
+    },
+    {
+      "name": "Caribbean Sea",
+      "aka": [],
+      "kind": "region",
+      "realName": "Caribbean Sea",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Caribbean_Sea"
+    },
+    {
+      "name": "Castillo de Jagua",
+      "aka": [],
+      "kind": "region",
+      "realName": "Castillo de Jagua",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Castillo_de_Jagua"
+    },
+    {
+      "name": "Castillo de la Real Fuerza",
+      "aka": [],
+      "kind": "site",
+      "realName": "Castillo de la Real Fuerza",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Castillo_de_la_Real_Fuerza"
+    },
+    {
+      "name": "Castillo de San Salvador de la Punta",
+      "aka": [],
+      "kind": "site",
+      "realName": "Castillo San Salvador de la Punta",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Castillo_de_San_Salvador_de_la_Punta"
+    },
+    {
+      "name": "Castillo Morro",
+      "aka": [
+        "Castillo de los Tres Reyes Magos del Morro"
+      ],
+      "kind": "site",
+      "realName": "Morro Castle (Havana)",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Castillo_Morro"
+    },
+    {
+      "name": "Cat Island",
+      "aka": [],
+      "kind": "region",
+      "realName": "Cat Island, Bahamas",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Cat_Island"
+    },
+    {
+      "name": "Cathedral of Havana",
+      "aka": [
+        "La Catedral de la Virgen María de la Concepción Inmaculada de La Habana"
+      ],
+      "kind": "site",
+      "realName": "Havana Cathedral",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Cathedral_of_Havana"
+    },
+    {
+      "name": "Cayman Sound",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Cayman_Sound"
+    },
+    {
+      "name": "Cayo Island",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Cayo_Island"
+    },
+    {
+      "name": "Charleston",
+      "aka": [
+        "Charles-Towne"
+      ],
+      "kind": "region",
+      "realName": "Charleston, South Carolina",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Charleston"
+    },
+    {
+      "name": "Charlotte",
+      "aka": [],
+      "kind": "region",
+      "realName": "Lucea, Jamaica",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Charlotte_(fort)"
+    },
+    {
+      "name": "Chinchorro",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Chinchorro"
+    },
+    {
+      "name": "Conttoyor",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Conttoyor"
+    },
+    {
+      "name": "Corozal",
+      "aka": [],
+      "kind": "region",
+      "realName": "Corozal District",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Corozal"
+    },
+    {
+      "name": "Crooked Island",
+      "aka": [],
+      "kind": "region",
+      "realName": "Crooked Island, Bahamas",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Crooked_Island"
+    },
+    {
+      "name": "Cumberland Bay",
+      "aka": [],
+      "kind": "region",
+      "realName": "Guantánamo Bay",
+      "dlc": "Freedom Cry",
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Cumberland_Bay"
+    },
+    {
+      "name": "Devil's Eye Caverns",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Devil's_Eye_Caverns"
+    },
+    {
+      "name": "Dry Tortuga",
+      "aka": [],
+      "kind": "region",
+      "realName": "Dry Tortugas",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Dry_Tortuga"
+    },
+    {
+      "name": "Eleuthera",
+      "aka": [],
+      "kind": "region",
+      "realName": "Eleuthera",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Eleuthera"
+    },
+    {
+      "name": "Fort Charles",
+      "aka": [],
+      "kind": "region",
+      "realName": "Fort Charles (Jamaica)",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Fort_Charles"
+    },
+    {
+      "name": "Fort Lully",
+      "aka": [
+        "Navassa"
+      ],
+      "kind": "region",
+      "realName": "Navassa Island",
+      "dlc": "Freedom Cry",
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Fort_Lully"
+    },
+    {
+      "name": "Fort Matías",
+      "aka": [
+        "Punta Guarico"
+      ],
+      "kind": "region",
+      "realName": null,
+      "dlc": "Freedom Cry",
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Fort_Mat%C3%ADas"
+    },
+    {
+      "name": "Gibara",
+      "aka": [],
+      "kind": "region",
+      "realName": "Gibara",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Gibara"
+    },
+    {
+      "name": "Governor's Mansion",
+      "aka": [],
+      "kind": "site",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Governor's_Mansion_(Havana)"
+    },
+    {
+      "name": "Grand Cayman",
+      "aka": [],
+      "kind": "region",
+      "realName": "Grand Cayman",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Grand_Cayman"
+    },
+    {
+      "name": "Great Inagua",
+      "aka": [],
+      "kind": "region",
+      "realName": "Inagua",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Great_Inagua"
+    },
+    {
+      "name": "Havana",
+      "aka": [],
+      "kind": "region",
+      "realName": "Havana",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Havana"
+    },
+    {
+      "name": "Havana bureau",
+      "aka": [],
+      "kind": "site",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Havana_bureau"
+    },
+    {
+      "name": "Île à Vache",
+      "aka": [],
+      "kind": "region",
+      "realName": "Île-à-Vache",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/%C3%8Ele_%C3%A0_Vache"
+    },
+    {
+      "name": "Isla de la Juventud",
+      "aka": [
+        "Pinos Isle"
+      ],
+      "kind": "region",
+      "realName": "Isla de la Juventud",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Isla_de_la_Juventud"
+    },
+    {
+      "name": "Isla Faro",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": "Freedom Cry",
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Isla_Faro"
+    },
+    {
+      "name": "Isla Parámo",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": "Freedom Cry",
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Isla_Par%C3%A1mo"
+    },
+    {
+      "name": "Isla Providencia",
+      "aka": [],
+      "kind": "region",
+      "realName": "Isla de Providencia",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Isla_Providencia"
+    },
+    {
+      "name": "Isle-du-Fey",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": "Freedom Cry",
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Isle-du-Fey"
+    },
+    {
+      "name": "Jiguey",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Jiguey"
+    },
+    {
+      "name": "Kabah Ruins",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Kabah_Ruins"
+    },
+    {
+      "name": "Kingston",
+      "aka": [],
+      "kind": "region",
+      "realName": "Kingston, Jamaica",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Kingston"
+    },
+    {
+      "name": "Kingston bureau",
+      "aka": [],
+      "kind": "site",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Kingston_bureau"
+    },
+    {
+      "name": "La Concepcion wreck",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/La_Concepcion_wreck"
+    },
+    {
+      "name": "Laurens Prins' manor",
+      "aka": [],
+      "kind": "site",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Laurens_Prins'_manor"
+    },
+    {
+      "name": "Long Bay",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Long_Bay"
+    },
+    {
+      "name": "Mariguana Island",
+      "aka": [],
+      "kind": "region",
+      "realName": "Mayaguana",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Mariguana_Island"
+    },
+    {
+      "name": "Maroon hideout",
+      "aka": [],
+      "kind": "site",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Maroon_hideout"
+    },
+    {
+      "name": "Martinique",
+      "aka": [],
+      "kind": "region",
+      "realName": "Martinique",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Martinique"
+    },
+    {
+      "name": "Martock Island",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": "Freedom Cry",
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Martock_Island"
+    },
+    {
+      "name": "Matanzas",
+      "aka": [],
+      "kind": "region",
+      "realName": "Matanzas",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Matanzas"
+    },
+    {
+      "name": "Misteriosa",
+      "aka": [],
+      "kind": "region",
+      "realName": "Misteriosa Bank",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Misteriosa"
+    },
+    {
+      "name": "Montez",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": "Freedom Cry",
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Montez"
+    },
+    {
+      "name": "Montreal",
+      "aka": [],
+      "kind": "region",
+      "realName": "Montreal",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Montreal"
+    },
+    {
+      "name": "Mystery Island",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Mystery_Island"
+    },
+    {
+      "name": "Nassau",
+      "aka": [],
+      "kind": "region",
+      "realName": "Nassau, Bahamas",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Nassau"
+    },
+    {
+      "name": "Nassau bureau",
+      "aka": [],
+      "kind": "site",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Nassau_bureau"
+    },
+    {
+      "name": "New Bone",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/New_Bone"
+    },
+    {
+      "name": "New Providence",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/New_Providence"
+    },
+    {
+      "name": "Ocracoke",
+      "aka": [],
+      "kind": "region",
+      "realName": "Ocracoke, North Carolina",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Ocracoke"
+    },
+    {
+      "name": "Old Avery",
+      "aka": [],
+      "kind": "site",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Old_Avery"
+    },
+    {
+      "name": "Old Fort of Nassau",
+      "aka": [],
+      "kind": "site",
+      "realName": "Old Fort of Nassau",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Old_Fort_of_Nassau"
+    },
+    {
+      "name": "Petite Caverne",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Petite_Caverne"
+    },
+    {
+      "name": "Port Royal",
+      "aka": [],
+      "kind": "region",
+      "realName": "Port Royal",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Port_Royal"
+    },
+    {
+      "name": "Port-au-Prince",
+      "aka": [],
+      "kind": "region",
+      "realName": "Port-au-Prince",
+      "dlc": "Freedom Cry",
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Port-au-Prince"
+    },
+    {
+      "name": "Príncipe",
+      "aka": [],
+      "kind": "region",
+      "realName": "Príncipe",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Pr%C3%ADncipe"
+    },
+    {
+      "name": "Queen's Staircase",
+      "aka": [],
+      "kind": "site",
+      "realName": "Queen's Staircase",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Queen's_Staircase"
+    },
+    {
+      "name": "Republic of Pirates",
+      "aka": [
+        "Flying Gang"
+      ],
+      "kind": "region",
+      "realName": "Flying Gang",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Republic_of_Pirates"
+    },
+    {
+      "name": "Sacrifice Island",
+      "aka": [],
+      "kind": "region",
+      "realName": "Isla de Sacrificios",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Sacrifice_Island"
+    },
+    {
+      "name": "Salt Key Bank",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Salt_Key_Bank"
+    },
+    {
+      "name": "Salt Lagoon",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Salt_Lagoon"
+    },
+    {
+      "name": "San Ignacio wreck",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/San_Ignacio_wreck"
+    },
+    {
+      "name": "San Juan",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/San_Juan"
+    },
+    {
+      "name": "Santanillas",
+      "aka": [
+        "Swan Islands"
+      ],
+      "kind": "region",
+      "realName": "Swan Islands, Honduras",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Santanillas"
+    },
+    {
+      "name": "Scafell Island",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": "Freedom Cry",
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Scafell_Island"
+    },
+    {
+      "name": "Serranilla",
+      "aka": [],
+      "kind": "region",
+      "realName": "Serranilla Bank",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Serranilla"
+    },
+    {
+      "name": "The Black Trench",
+      "aka": [
+        "Black Trench"
+      ],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/The_Black_Trench"
+    },
+    {
+      "name": "The Blue Hole",
+      "aka": [
+        "Blue Hole"
+      ],
+      "kind": "region",
+      "realName": null,
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/The_Blue_Hole"
+    },
+    {
+      "name": "Tortuga",
+      "aka": [],
+      "kind": "region",
+      "realName": "Tortuga (Haiti)",
+      "dlc": "Freedom Cry",
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Tortuga"
+    },
+    {
+      "name": "Tulum",
+      "aka": [],
+      "kind": "region",
+      "realName": "Tulum",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Tulum"
+    },
+    {
+      "name": "Wellington",
+      "aka": [],
+      "kind": "region",
+      "realName": null,
+      "dlc": "Freedom Cry",
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Wellington"
+    },
+    {
+      "name": "Yucatán Peninsula",
+      "aka": [],
+      "kind": "region",
+      "realName": "Yucatán Peninsula",
+      "dlc": null,
+      "wikiUrl": "https://assassinscreed.fandom.com/wiki/Yucat%C3%A1n_Peninsula"
+    }
+  ]
+}

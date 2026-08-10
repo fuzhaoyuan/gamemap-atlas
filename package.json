@@ -1,0 +1,9 @@
+{
+  "name": "gamemap-atlas",
+  "private": true,
+  "scripts": {
+    "dev": "node server.js",
+    "prod": "node server.js --static",
+    "check": "node check.js"
+  }
+}
